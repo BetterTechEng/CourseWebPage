@@ -12,9 +12,9 @@
 
   var PL = {
     // ---- page <head>
-    'meta.title': 'AI-Driven QA Engineering | 8-tygodniowa edycja online dla specjalistów IT',
+    'meta.title': 'QAvector.ai — AI-Driven QA Engineering | The Next Direction in Quality Engineering',
     'meta.description': 'Ośmiotygodniowa edycja online dla osób z doświadczeniem w projektach IT. Dołącz do Lumeo, szybko rosnącego sklepu internetowego, jako inżynier jakości i od podstaw zbuduj proces jakości oparty na AI, zanim platforma wystartuje.',
-    'meta.ogTitle': 'AI-Driven QA Engineering — 8-tygodniowa edycja online',
+    'meta.ogTitle': 'QAvector.ai — AI-Driven QA Engineering',
     'meta.ogDescription': 'Nie ucz się tylko narzędzi AI. Naucz się inaczej myśleć i pracować. Jedna premiera, osiem etapów i AI na każdym kroku procesu jakości.',
 
     // ---- strings set from script
@@ -30,7 +30,7 @@
 
     // ---- skip link, header
     'skip.01': 'Przejdź do treści',
-    'nav.01': 'AI-Driven QA Engineering<small>Otwarta edycja online · 8 tygodni</small>',
+    'nav.01': 'QAvector<span class="brand-tld">.ai</span><small>Edukacja: AI i jakość</small>',
     'nav.02': 'Lumeo',
     'nav.03': 'Podróż',
     'nav.04': 'Tematy AI',
@@ -94,6 +94,10 @@
     'why.05': 'Więcej generowanego kodu to więcej decyzji o zaufaniu. <strong>Jakość nie jest już ostatnim punktem kontrolnym. Ciągła jakość sprawia, że tempo AI da się wykorzystać biznesowo.</strong>',
     'why.06': 'Nowy Model Cyklu Wytwarzania Oprogramowania',
     'why.10': 'Porównanie SDLC i ADLC',
+    'why.11': 'Problem rynkowy',
+    'why.12': 'AI zmienia tradycyjny cykl wytwarzania oprogramowania.',
+    'why.13': 'Rozwiązanie',
+    'why.14': 'Transformacja kompetencji inżynierskich.',
     'why.08': 'Porównanie SDLC, hybrydowego SDLC i ADLC',
     'lc.01': 'SDLC vs. ADLC',
     'lc.02': 'Porównanie tradycyjnego cyklu wytwarzania oprogramowania, modelu hybrydowego z agentami AI oraz cyklu tworzenia rozwiązań zorientowanego na AI w inżynierii jakości (QA)',
@@ -549,9 +553,12 @@
     'contact.31': 'Na przykład: Twoje doświadczenie w projektach IT, jak obecnie używasz AI albo pytanie o edycję.',
 
     // ---- footer
-    'footer.01': 'AI-Driven QA Engineering',
+    'footer.01': 'QAvector<span class="brand-tld">.ai</span>',
     'footer.02': 'Zarezerwuj miejsce',
     'footer.03': 'Informacja o prywatności',
+    'footer.04': 'Kontakt',
+    'footer.05': 'Wsparcie',
+    'footer.06': 'Współpraca B2B',
 
     // ---- SDLC / ADLC illustration (SVG text lines)
   };
