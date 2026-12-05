@@ -50,8 +50,58 @@ Terminy, czas trwania, liczba miejsc, cena, format, program i adresy e-mail powt
 - Ścieżki muszą być względne, żeby działały na GitHub Pages.
 - Używaj istniejących zmiennych CSS (kolory, promienie, fonty) i istniejących komponentów zamiast nowych wartości.
 - Zachowaj responsywność (progi m.in. 1180, 980, 720, 430 px) i dostępność: semantyczny HTML, jeden `h1`, etykiety pól, widoczny focus, obsługa klawiaturą, `alt` / `aria-label`, `prefers-reduced-motion`, działanie bez JavaScriptu (`<noscript>`).
-- Nowa lub przeniesiona sekcja: sprawdź nawigację, kotwice i numerację `section-id` (EN i PL).
+- Nowa lub przeniesiona sekcja: sprawdź nawigację i kotwice (EN i PL).
 - Rób zmiany tylko w zakresie prośby. Nie przepisuj przy okazji niezwiązanych sekcji.
+
+## Paleta kolorów i styl
+
+Źródłem są zmienne CSS w `:root` w `index.html`. Przy zmianie palety zaktualizuj też tę sekcję.
+
+### Kolory bazowe
+
+| Grupa | Zmienne i wartości |
+|---|---|
+| Granat (ciemne tła) | `--navy-950` #0B1220, `--navy-900` #111C2E |
+| Tekst i neutralne | `--ink-900` #0F172A, `--slate-800` #1E293B, `--slate-700` #334155, `--slate-600` #475569, `--slate-500` #64748B, `--slate-400` #94A3B8, `--slate-300` #CBD5E1, `--slate-200` #E2E8F0, `--slate-100` #F1F5F9, `--neutral-50` #F8FAFC, `--white` #FFFFFF |
+| Limonka (marka, główne CTA) | `--lime-400` #A3E635, `--lime-500` #84CC16, `--lime-600` #65A30D |
+| Niebieski (akcent, linki, focus) | `--blue-800` #1E40AF, `--blue-700` #1D4ED8, `--blue-600` #2563EB, `--blue-400` #60A5FA, `--blue-300` #93C5FD, `--blue-200` #BFDBFE, `--blue-100` #DBEAFE, `--blue-50` #EFF6FF |
+| Sukces | `--green-700` #15803D, `--green-300` #86EFAC, `--green-50` #F0FDF4 |
+| Ostrzeżenie | `--amber-800` #92400E, `--amber-700` #B45309, `--amber-300` #FCD34D, `--amber-50` #FFFBEB |
+| Błąd | `--red-700` #B91C1C, `--red-300` #FCA5A5, `--red-50` #FEF2F2 |
+
+### Role kolorów
+
+W komponentach używaj zmiennych semantycznych, nie bazowych. Dzięki temu element działa na jasnym i ciemnym tle.
+
+| Rola | Zmienna | Jasne tło | Ciemne tło |
+|---|---|---|---|
+| Tło strony | `--background-primary` | neutral-50 | navy-950 |
+| Karty | `--surface-primary` | white | slate-800 |
+| Tekst główny | `--text-primary` | ink-900 | neutral-50 |
+| Tekst pomocniczy | `--text-secondary` | slate-600 | slate-300 |
+| Obramowania | `--border-default` | slate-300 | slate-700 |
+| Główny przycisk | `--action-primary` / `--action-primary-text` | lime-400 / navy-950 | lime-400 / navy-950 |
+| Akcent | `--accent` | blue-600 | blue-400 |
+| Linki | `--link-default` | blue-600 | blue-400 |
+| Focus | `--focus-ring` | blue-600 | blue-400 |
+| Statusy | `--status-success`, `--status-warning`, `--status-error`, `--status-info` (+ `-bg`, `-border`) | odcienie z tabeli wyżej | osobne, jaśniejsze wartości |
+
+Ciemny wariant włączają m.in. klasy `.header`, `.hero`, `.dark` i `.closing`.
+
+### Zasady użycia
+
+- Limonka to kolor marki: główne przyciski (zawsze z granatowym tekstem) i kreska pod nagłówkami sekcji. Nie używaj jej jako koloru tekstu na jasnym tle, bo kontrast jest za słaby.
+- Niebieski służy do linków, akcentów, ikon i focusu.
+- Zielony, bursztynowy i czerwony oznaczają tylko statusy, nie dekorację.
+- Nie dodawaj nowych kolorów ani wartości hex w komponentach. Wyjątek: flagi języków i logotypy firm trzecich w ich barwach.
+
+### Typografia i kształty
+
+- Nagłówki: `--display` (Space Grotesk). Tekst: `--body` (DM Sans). Etykiety i kod: `--mono` (IBM Plex Mono).
+- Zaokrąglenia: `--radius-xs` 6px, `--radius-sm` 8px, `--radius-md` 10px, `--radius-lg` 14px, `--radius-xl` 20px.
+- Nagłówek sekcji: `h2.section-id` (duża nazwa z limonkową kreską), pod nim podtytuł `p.section-sub`. Wyśrodkowany we wszystkich sekcjach oprócz Rezerwacji, bez numeracji.
+
+`css/styles.css` (podstrony `privacy.html` i `thank-you.html`) ma własne zmienne. Nie zakładaj, że są zgodne z tą paletą.
 
 ## Bezpieczeństwo, prywatność, publikacja
 
