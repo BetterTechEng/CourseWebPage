@@ -473,8 +473,7 @@
     'cohort.42': 'Harmonogram edycji',
 
     // ---- 12 results
-    'results.01': 'Opinie',
-    'results.02': 'Opinie uczestników.',
+    'results.01': 'Opinie uczestników',
     'results.03': 'Pierwsza edycja to pilotaż.',
     'results.04': 'Opinie uczestników i wyniki opublikujemy po jej zakończeniu. Mierzymy zadowolenie po każdym etapie, postępy w efektach uczenia się oraz to, co uczestnicy stosują w praktyce 30 dni później.',
 
