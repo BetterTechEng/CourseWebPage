@@ -12,9 +12,9 @@
 
   var PL = {
     // ---- page <head>
-    'meta.title': 'QAvector.ai — AI-Driven QA Engineering | The Next Direction in Quality Engineering',
+    'meta.title': 'QAvector — AI-Driven QA Engineering | Nowy kierunek w inżynierii jakości',
     'meta.description': 'Ośmiotygodniowa edycja online dla osób z doświadczeniem w projektach IT. Dołącz do Lumeo, szybko rosnącego sklepu internetowego, jako inżynier jakości i od podstaw zbuduj proces jakości oparty na AI, zanim platforma wystartuje.',
-    'meta.ogTitle': 'QAvector.ai — AI-Driven QA Engineering',
+    'meta.ogTitle': 'QAvector — AI-Driven QA Engineering',
     'meta.ogDescription': 'Nie ucz się tylko narzędzi AI. Naucz się inaczej myśleć i pracować. Jedna premiera, osiem etapów i AI na każdym kroku procesu jakości.',
 
     // ---- strings set from script
@@ -30,19 +30,21 @@
 
     // ---- skip link, header
     'skip.01': 'Przejdź do treści',
-    'nav.01': 'QAvector<span class="brand-tld">.ai</span><small>Edukacja: AI i jakość</small>',
-    'nav.02': 'Lumeo',
-    'nav.03': 'Podróż',
+    'nav.01': 'QAvector<small>Edukacja: AI i jakość</small>',
+    'nav.03': 'Program',
     'nav.04': 'Tematy AI',
-    'nav.05': 'Dla kogo',
-    'nav.06': 'Edycja',
+    'nav.05': 'Prowadzący',
+    'nav.06': 'I Edycja',
     'nav.07': 'FAQ',
+    'nav.11': 'Oferta',
     'nav.08': 'Zarezerwuj miejsce',
     'nav.09': 'Język',
     'nav.10': 'Menu główne',
 
     // ---- hero
     'hero.01': 'Zapisy na I edycję',
+    'hero.tagline': 'Nowy kierunek w inżynierii jakości.',
+    'hero.motto': 'Poznaj. Buduj. Zmieniaj.',
     'hero.03': 'Zostań inżynierem jakości, który wie, kiedy zaufać AI',
     'hero.04': 'Ośmiotygodniowa edycja online: jedna premiera, osiem etapów, AI na każdym kroku — a decyzje podejmujesz Ty.',
     'hero.05': 'Dołączasz do Lumeo, szybko rosnącego sklepu internetowego, jako inżynier jakości. Za osiem tygodni jego nowa platforma sprzedażowa wystartuje, a Ty od podstaw projektujesz proces jakości oparty na AI i uruchamiasz go w systemach Lumeo przed dniem premiery.',
@@ -87,7 +89,7 @@
     'hero.44': 'AI wykonuje żmudną pracę. Ty pozostajesz sędzią jakości.',
 
     // ---- 01 why now
-    'why.01': '01 / Dlaczego teraz',
+    'why.01': 'Dlaczego teraz',
     'why.02': 'AI buduje oprogramowanie szybciej.<br>Twoje kompetencje jakościowe muszą dotrzymać kroku.',
     'why.03': '<strong>SDLC — Software Development Lifecycle (cykl życia oprogramowania):</strong> ludzie planują, budują i testują etapami.',
     'why.04': '<strong>ADLC — Agentic Development Lifecycle:</strong> agentowa AI buduje, testuje i naprawia kod w ciągłej pętli, a ludzie wyznaczają kierunek, recenzują i decydują.',
@@ -181,7 +183,7 @@
     'lc.14': 'Agent AI',
 
     // ---- 02 mindset
-    'mindset.01': '02 / Zmiana sposobu myślenia',
+    'mindset.01': 'Zmiana sposobu myślenia',
     'mindset.02': 'Nauka narzędzi AI to łatwa część.<br>Liczy się zmiana sposobu pracy.',
     'mindset.03': 'AI staje się częścią codziennej pracy nad oprogramowaniem i jakością, a nie okazjonalnym dodatkiem. To wymaga nowego sposobu myślenia, nie tylko nowych umiejętności.',
     'mindset.05': 'Wymiar',
@@ -208,7 +210,7 @@
     'mindset.26': 'Przewijane porównanie tradycyjnego QA i QA wspieranego przez AI',
 
     // ---- 03 quality ownership
-    'role.01': '03 / Nowe odpowiedzialności',
+    'role.01': 'Nowe odpowiedzialności',
     'role.02': 'Granice QA się zacierają.<br>Odpowiedzialność za jakość — nie.',
     'role.04': 'Dzięki AI programiści generują testy, analitycy walidują wymagania, a inżynierowie QA piszą kod z agentami. Ta edycja przygotowuje Cię do podejmowania tych decyzji — popartych dowodami — niezależnie od tego, co jeszcze obejmuje Twoja rola w zespole.',
     'role.05': 'Ewolucja roli',
@@ -233,7 +235,7 @@
     'role.25': 'Odpowiadaj za jakość.',
 
     // ---- 04 learning outcomes
-    'outcomes.01': '04',
+    'outcomes.01': 'Efekty',
     'outcomes.02': 'Co będziesz potrafić.',
     'outcomes.04': 'Kwestionować wymagania z pomocą AI.',
     'outcomes.05': 'Znajdziesz luki i sprzeczności w specyfikacji, odrzucisz zmyślone wymagania i zamienisz to, co zostanie, w zweryfikowane wymagania z kryteriami akceptacji.',
@@ -249,7 +251,6 @@
     'outcomes.15': 'Zbudujesz narzędzie o powtarzalnym wyniku, połączysz wszystko w jeden proces z punktami kontroli i uruchomisz go w dniu premiery.',
 
     // ---- 05 the case
-    'lumeo.01': '05 / Studium przypadku',
     'lumeo.02': 'Ćwicz na prawdziwej aplikacji,<br>nie na slajdach.',
     'lumeo.04': 'Scenariusz',
     'lumeo.05': 'Lumeo za osiem tygodni uruchamia nową platformę sprzedażową, a dotychczasowy sposób dbania o jakość nie nadąża za tempem zmian. <strong>Dołączasz jako inżynier jakości. Twoja misja: zaprojektować od podstaw proces jakości oparty na AI i uruchomić go w systemach Lumeo przed dniem premiery.</strong>',
@@ -279,9 +280,9 @@
     'lumeo.29': 'Wyłącznie fikcyjne dane: użytkownicy, produkty i karty testowe',
 
     // ---- 06 journey
-    'journey.01': '06 / Program',
+    'journey.01': 'Program',
     'journey.02': 'Jedna premiera. Osiem etapów.<br>Osiem tygodni.',
-    'journey.04': 'AI-Driven QA Journey — Dzień zero i osiem etapów',
+    'journey.04': 'Program AI-Driven QA — Dzień zero i osiem etapów',
     'journey.05': 'Etap',
     'journey.06': 'Termin',
     'journey.07': 'Co się dzieje w Lumeo',
@@ -327,7 +328,7 @@
     'journey.47': 'Każdy etap zaczyna się od wydarzenia w Lumeo, a nie od tematu do przerobienia.',
     'journey.48': 'Jak to działa · 2',
     'journey.49': 'Zwroty akcji',
-    'journey.50': 'W trakcie podróży sytuacja się zmienia: wymaganie zostaje przepisane, termin wydania przesunięty. Twój proces musi to wytrzymać.',
+    'journey.50': 'W trakcie programu sytuacja się zmienia: wymaganie zostaje przepisane, termin wydania przesunięty. Twój proces musi to wytrzymać.',
     'journey.51': 'Jak to działa · 3',
     'journey.52': 'Rezultaty zamiast zaliczeń',
     'journey.53': 'Po ośmiu etapach masz osiem działających rozwiązań, które razem tworzą kompletny proces i są dowodem Twoich kompetencji, niezależnie od branży i stanowiska.',
@@ -335,10 +336,10 @@
     'journey.55': 'Rytm',
     'journey.56': 'Dwa spotkania na żywo w tygodniu i samodzielne działanie w systemach Lumeo, łącznie 4–6 godzin tygodniowo.',
     'journey.58': 'Zarezerwuj miejsce',
-    'journey.59': 'Przewijane etapy AI-Driven QA Journey',
+    'journey.59': 'Przewijane etapy programu AI-Driven QA',
 
     // ---- 07 AI topics
-    'topics.01': '07 / Modele Sztucznej Inteligencji',
+    'topics.01': 'Modele Sztucznej Inteligencji',
     'topics.02': 'Umiejętności AI, uczone dokładnie<br>tam, gdzie ich potrzebujesz.',
     'topics.04': 'AI Verification Loop',
     'topics.05': 'Kontekst',
@@ -397,7 +398,6 @@
     // ---- 08 recognition
 
     // ---- 09 who it's for
-    'fit.01': '08 / Dla kogo',
     'fit.02': 'Czy ta edycja jest dla Ciebie?',
     'fit.03': 'To dobre dopasowanie, jeśli…',
     'fit.04': 'Masz doświadczenie w projektach IT, na przykład w testowaniu, analizie systemowej lub analizie wymagań.',
@@ -417,10 +417,9 @@
     'fit.18': 'Otwartości na zmianę sposobu pracy i czasu na 4–6 godzin tygodniowo przez osiem tygodni.',
 
     // ---- 10 trainer
-    'trainer.01': '09 / Prowadzący',
+    'trainer.01': 'Prowadzący',
     'trainer.02': 'Zdjęcie trenera<br>Wkrótce',
     'trainer.03': 'Szczegóły wkrótce',
-    'trainer.04': 'Prowadzący.',
     'trainer.05': 'Imiona i nazwiska trenerów, ich doświadczenie i tło zawodowe opublikujemy razem z terminami edycji.',
     'trainer.07': 'Zdjęcie trenera nie zostało jeszcze dostarczone',
     'trainer.n1': 'Trener 1 — imię i nazwisko wkrótce',
@@ -431,7 +430,7 @@
     'trainer.b2': 'Krótki opis: dwa–trzy zdania o doświadczeniu w inżynierii jakości, automatyzacji testów i wykorzystaniu AI w codziennej pracy testowej.',
 
     // ---- 11 the cohort
-    'cohort.01': '10 / Edycja',
+    'cohort.01': 'Edycja',
     'cohort.02': 'Najbliższa edycja:<br>1 lut – 26 mar 2027.',
     'cohort.04': 'Czas trwania',
     'cohort.05': '8 tygodni + Dzień zero',
@@ -474,15 +473,14 @@
     'cohort.42': 'Harmonogram edycji',
 
     // ---- 12 results
-    'results.01': '11 / Wyniki',
+    'results.01': 'Opinie',
     'results.02': 'Opinie uczestników.',
     'results.03': 'Pierwsza edycja to pilotaż.',
     'results.04': 'Opinie uczestników i wyniki opublikujemy po jej zakończeniu. Mierzymy zadowolenie po każdym etapie, postępy w efektach uczenia się oraz to, co uczestnicy stosują w praktyce 30 dni później.',
 
     // ---- 13 FAQ
     // ---- 08 pricing
-    'pricing.01': '13 / Cennik',
-    'pricing.02': 'Cennik',
+    'pricing.01': 'Cennik',
     'pricing.03': 'Lista oczekujących',
     'pricing.04': 'Otrzymasz:',
     'pricing.05': '8 tygodni pracy bazując na istniejącym projekcie e-commerce',
@@ -490,11 +488,12 @@
     'pricing.07': 'Nagrywane sesje LIVE Q&amp;A — dwie sesje co tydzień',
     'pricing.08': 'Wszystkie instrukcje i materiały od prowadzących',
     'pricing.09': '12 miesięcy dostępu do materiałów',
-    'faq.01': '12 / FAQ',
+    'faq.01': 'FAQ',
     'faq.21': 'Najczęściej zadawane pytania',
     'faq.22': 'Masz dodatkowe pytania?',
     'faq.23': 'E-mail',
     'faq.24': 'Telefon',
+    'faq.25': 'Czego potrzebujesz i czego od Ciebie oczekujemy?',
     'faq.03': 'Czy potrzebuję płatnej subskrypcji AI?',
     'faq.04': 'Nie. Darmowy plan ChatGPT, Claude, Gemini lub GitHub Copilot wystarczy do każdego wyzwania. Płatny plan jest zalecany, bo daje dłuższe rozmowy i mniej limitów.',
     'faq.05': 'Jakiego sprzętu i oprogramowania potrzebuję?',
@@ -521,7 +520,7 @@
     'closing.04': 'Program',
 
     // ---- 14 contact form
-    'contact.01': '14 / Rezerwacja',
+    'contact.01': 'Rezerwacja',
     'contact.02': 'Zarezerwuj miejsce<br>w najbliższej edycji.',
     'contact.03': 'Data Rozpoczęcia',
     'contact.04': 'Maks. Ilość Miejsc',
@@ -553,12 +552,10 @@
     'contact.31': 'Na przykład: Twoje doświadczenie w projektach IT, jak obecnie używasz AI albo pytanie o edycję.',
 
     // ---- footer
-    'footer.01': 'QAvector<span class="brand-tld">.ai</span>',
+    'footer.01': 'QAvector',
     'footer.02': 'Zarezerwuj miejsce',
     'footer.03': 'Informacja o prywatności',
     'footer.04': 'Kontakt',
-    'footer.05': 'Wsparcie',
-    'footer.06': 'Współpraca B2B',
 
     // ---- SDLC / ADLC illustration (SVG text lines)
   };
